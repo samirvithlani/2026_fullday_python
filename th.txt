@@ -1,0 +1,97 @@
+PYTHON:
+------
+web application 
+DATA SCIENCE:
+
+--->
+programming lang:
+	c,cpp,js
+scripting lang:
+	python,js,php..
+
+2 type prog/scripting lang
+type
+1) statically typed:
+	when we declare variable we have to define data type of it.
+	c,cpp,java
+2) dynamically typed:
+	when we declare variable we dont have to define data type of it.
+	js,python
+	compiler will decide
+
+file: .jsm.c. .py
+
+compiler | interpreter:
+
+vs code:
+python install:
+
+python_learnin [f]
+	open with code if options option is not available
+	open vs code go to file open folder select folder
+	
+
+
+to run code if not avaialble:
+go to exte:
+search code run
+check symbol .run and install it
+
+c:
+scanf("%d",&no1);
+
+no1 = input("enter value")
+
+input function return string always
+
+
+operators:
+defination:
+	operators are special symbole which can use to peform any operation on operands
+unery operators:
+	it required min 1 operand
+	++a, --a, a++
+	python does not have unery operators
+binery operators
+	it required min 2 operand
+ternery operators
+	it required min 3 operand
+	python does not have ternery
+
+
+arithmetic operators:+,-,*,/,%,//,**
+asignment operators:=, +=,-......
+relational operators:<,>,<=,>,>=,==,!=
+logical operators : and or not
+
+membership operators: in not in
+identity operators: is is not
+
+
+
+type casting:
+change to data type:
+implicit type casting:
+	compiler will do :
+	int x = 190.89
+	-->190
+
+explicit type casting:
+
+	int x = (int)190.90
+	x = 190
+
+	float f = (float)100
+	100.00
+
+	narrow/down type casting is not possible:
+	big data type value can not fit to smaller data type
+	int x = (int)90.90
+
+	up/broder type casting is possible
+
+	float f = (float)10
+
+
+
+
