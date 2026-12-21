@@ -92,6 +92,20 @@ explicit type casting:
 
 	float f = (float)10
 
+decision making sattments:
+
+if else
+switch case
+loops
+
+
+
+
+take 2 nos form user:
+no1 = 100
+no2 = 200
+
+of no1 is bigger max = 100 else max = 200
 
 
 
