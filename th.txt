@@ -133,3 +133,24 @@ range()
 for i in range(1,10):
 
 
+## **2. Railway Collision Simulator**
+
+Two trains are travelling towards each other.
+
+- Train A starts at position 0 and moves 60 km/h.
+- Train B starts at position 300 km and moves 40 km/h.
+- Both move simultaneously.
+- Calculate their positions every minute.
+- Stop when they meet.
+- Display total time and meeting position.
+
+
+
+
+#get bank pin from user:
+max chances are 3
+0000
+1203
+1456
+6587
+
