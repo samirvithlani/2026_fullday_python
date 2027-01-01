@@ -154,3 +154,22 @@ max chances are 3
 1456
 6587
 
+int
+float
+str
+boolean
+None
+
+str:string
+string is immutable:
+string stores data in dynamic array:
+string stores data in index manner
+string allows neg indexing..
+string is supscritable:
+string is iterable:
+string allows duplicate chars:
+string allows slicing in python:
+
+
+
+
